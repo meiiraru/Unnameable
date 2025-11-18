@@ -1,0 +1,15 @@
+# Made in Blockbench 5.0.3
+mtllib floor.mtl
+
+o cuboid
+v 1.5 0 1.5
+v 1.5 0 -1.5
+v -1.5 0 1.5
+v -1.5 0 -1.5
+vt 0 -2
+vt 3 -2
+vt 3 1
+vt 0 1
+vn 0 1 0
+usemtl m_b2e82e58-7016-a032-f53c-451a323df283
+f 3/1/1 1/2/1 2/3/1 4/4/1
